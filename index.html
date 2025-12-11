@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSIGNMENT-6</title>
+    <style>
+        .box1 {
+            height: 90px;
+            width: 100%;
+            /* background-color: blue; */
+
+
+        }
+
+        .box2 {
+            height: 90px;
+            width: 100%;
+
+        }
+
+        .image1 {
+            height: 200px;
+            width: 260px;
+            margin-top: -50px;
+        }
+
+        .box2 b {
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #004136;
+            margin-top: 100px;
+        }
+
+        .home {
+            text-align: center;
+            font-size: 20px;
+            font-weight: lighter;
+        }
+
+        .box3 {
+            height: 350px;
+            width: 100%;
+            background-color: #006D5B;
+
+
+        }
+
+        .image2 {
+            width: 1440px;
+            height: 350px;
+            opacity: 0.6;
+            position: absolute;
+            z-index: 2;
+        }
+
+        .main1 {
+            display: flex;
+            /* justify-content: center; */
+
+            align-items: center;
+            gap: 40px;
+            position: absolute;
+            z-index: 3;
+            margin-top: -250px;
+            margin-left: 220px;
+
+
+        }
+
+        .radius_box1 {
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            border-radius: 100%;
+
+        }
+
+        .radius_box2 {
+            height: 150px;
+            width: 150px;
+            background-color: red;
+            border-radius: 100%;
+            border: 9px solid white;
+            background-image: url(https://m.media-amazon.com/images/S/aplus-media-library-service-media/d280d0d7-989e-48f7-9474-168b914f6c2f.__CR0,0,1940,1200_PT0_SX970_V1___.png);
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        .radius_box3 {
+            height: 150px;
+            width: 150px;
+            background-color: red;
+            border-radius: 100%;
+            border: 9px solid white;
+            background-image: url(https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6nGnu4NUBKIlWH4rZ7VvIeQA2TfGPB8gr02PomtfycxjqVbDo);
+            background-size: cover;
+        }
+
+        .radius_box4 {
+            height: 150px;
+            width: 150px;
+            background-color: red;
+            border-radius: 100%;
+            border: 9px solid white;
+            background-image: url(https://assets.ajio.com/medias/sys_master/root/20240802/APOi/66ac0c8b6f60443f31e32ca3/-1117Wx1400H-700250950-green-MODEL.jpg);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .radius_box5 {
+            height: 150px;
+            width: 150px;
+            background-color: red;
+            border-radius: 100%;
+            border: 9px solid white;
+            background-image: url(https://mysleepyhead.com/media/catalog/product/4/t/4thaug_2ndhalf5889_green.jpg);
+            background-size: cover;
+        }
+
+        .radius_box6 {
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            border-radius: 100%;
+        }
+
+        .main2 {
+            display: flex;
+            gap: 20px;
+        }
+
+        .image3 {
+            height: 300px;
+            width: 400px;
+            background-color: aqua;
+            margin-left: 30px;
+            background-image: url(https://img.freepik.com/free-photo/interior-design-with-green-plants_23-2149155800.jpg?semt=ais_hybrid&w=740&q=80);
+            background-size: cover;
+        }
+
+        .box4 {
+            height: 300px;
+            width: 400px;
+            margin-top: -25px;
+        }
+
+        .small {
+            height: 30px;
+            width: 100px;
+            background-color: #004136;
+            border-radius: 30px;
+        }
+
+        .box5 {
+            height: 950px;
+            width: 400px;
+            background-color: #EDE8D0;
+            margin-left: 900px;
+            margin-top: -380px;
+        }
+
+        .main3 {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .box7 {
+            height: 60px;
+            width: 300px;
+            background-color: #c5bfa3;
+            border-radius: 40px;
+        }
+
+        .box8 {
+            height: 60px;
+            width: 300px;
+            background-color: #004136;
+            border-radius: 40px
+        }
+
+        .main4 {
+            display: flex;
+            margin-top: -530px;
+
+        }
+
+        .box9 {
+            height: 300px;
+            width: 400px;
+            margin-top: -50px;
+            margin-left: 30px;
+        }
+
+        .box10 {
+            height: 300px;
+            width: 400px;
+            background-color: aqua;
+            margin-top: -25px;
+            margin-left: 20px;
+            background-image: url(https://img.freepik.com/free-photo/high-angle-laptop-desk-with-plants_23-2149155726.jpg);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .main5 {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .circle_box1 {
+            height: 120px;
+            width: 120px;
+            background-color: #004136;
+            border-radius: 100%;
+            margin-top: 30px;
+            margin-left: 30px;
+            background-image: url(https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6nGnu4NUBKIlWH4rZ7VvIeQA2TfGPB8gr02PomtfycxjqVbDo);
+            background-size: cover;
+
+        }
+
+        .circle_box2 {
+            height: 120px;
+            width: 120px;
+            background-color: #004136;
+            border-radius: 100%;
+            margin-top: 30px;
+            margin-left: 30px;
+            background-image: url(https://m.media-amazon.com/images/S/aplus-media-library-service-media/d280d0d7-989e-48f7-9474-168b914f6c2f.__CR0,0,1940,1200_PT0_SX970_V1___.png);
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        .circle_box3 {
+            height: 120px;
+            width: 120px;
+            background-color: #004136;
+            border-radius: 100%;
+            margin-top: 30px;
+            margin-left: 30px;
+            background-image: url(https://img.freepik.com/free-photo/empty-modern-room-with-furniture_23-2149178329.jpg);
+            background-size: cover;
+        }
+
+        .main6 {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-left: 200px;
+            margin-top: -490px;
+        }
+
+        .circle_box4 {
+            height: 120px;
+            width: 120px;
+            background-color: #004136;
+            border-radius: 100%;
+            margin-top: 30px;
+            margin-left: 30px;
+            background-image: url(https://mysleepyhead.com/media/catalog/product/4/t/4thaug_2ndhalf5889_green.jpg);
+            background-size: cover;
+
+        }
+
+        .circle_box5 {
+            height: 120px;
+            width: 120px;
+            background-color: #004136;
+            border-radius: 100%;
+            margin-top: 30px;
+            margin-left: 30px;
+            background-image: url(https://assets.ajio.com/medias/sys_master/root/20240802/APOi/66ac0c8b6f60443f31e32ca3/-1117Wx1400H-700250950-green-MODEL.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+
+        .circle_box6 {
+            height: 120px;
+            width: 120px;
+            background-color: #004136;
+            border-radius: 100%;
+            margin-top: 30px;
+            margin-left: 30px;
+            background-image: url(https://img.freepik.com/free-photo/interior-design-with-green-plants_23-2149155800.jpg?semt=ais_hybrid&w=740&q=80);
+            background-size: cover;
+
+        }
+
+        .main7 {
+            display: flex;
+
+
+        }
+
+        .box11 {
+            height: 400px;
+            width: 390px;
+            background-color: #EDE8D0;
+            margin-top: 70px;
+            margin-left: 40px;
+            border-radius: 20px;
+            border: 2px solid #004136;
+
+        }
+
+        .box12 {
+            height: 400px;
+            width: 390px;
+            background-color: #EDE8D0;
+            margin-top: 70px;
+            margin-left: 30px;
+            border-radius: 20px;
+            border: 2px solid #004136;
+
+        }
+
+        .box13 {
+            height: 320px;
+            width: 400px;
+            background-color: #004136;
+            margin-top: -240px;
+            margin-left: 900px;
+        }
+
+        .image9 {
+            height: 200px;
+            width: 320px;
+            background-color: #004136;
+            margin: 35px;
+            background-image: url(https://img.freepik.com/free-photo/empty-modern-room-with-furniture_23-2149178329.jpg);
+            background-size: cover;
+            background-position: left;
+
+
+        }
+
+        .text1 {
+            height: 150px;
+            width: 320px;
+
+            margin: 35px;
+            margin-top: -35px;
+        }
+
+        .image10 {
+            height: 200px;
+            width: 320px;
+            background-color: #004136;
+            margin: 35px;
+            background-image: url(https://mysleepyhead.com/media/catalog/product/4/t/4thaug_2ndhalf5889_green.jpg);
+            background-size: cover;
+            background-position: left;
+            );
+            background-size: cover;
+            background-position: left;
+
+        }
+
+        .text2 {
+            height: 150px;
+            width: 320px;
+
+            margin: 35px;
+            margin-top: -35px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box1">
+        <img src="image.png" alt="logo" class="image1">
+
+    </div>
+
+    <div class="box2">
+        <div class="home"> <b>Home</b> <b>About</b> <b>Features</b> <b>Categories</b> <b>Contact</b> <input type="text"
+                placeholder="Search"> </div>
+    </div>
+    <div class="box3">
+        <img src="https://plus.unsplash.com/premium_photo-1683133425810-c4bf11ca2aac?q=80&w=1605&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="furniture" class="image2">
+    </div>
+    <section class="main1">
+        <div class="radius_box1"><h1 style="text-align: center;margin-top: 6px; color: #004136;"><</h1></div>
+        <div class="radius_box2"></div>
+        <div class="radius_box3"></div>
+        <div class="radius_box4"></div>
+        <div class="radius_box5"></div>
+        <div class="radius_box6"><h1 style="text-align: center;margin-top: 6px; color: #004136;">></h1></div>
+    </section>
+
+    <h1 style="margin-left: 30px; font-family: Arial, Helvetica, sans-serif; color: #004136;">Features</h1>
+    <hr style="height: 2px; background-color: #004136; width: 130px; margin-left: 30px; margin-top: -20px;">
+    <br>
+
+    <section class="main2">
+        <div class="image3"></div>
+
+        <div class="box4">
+            <h1 style="font-family: Arial, Helvetica, sans-serif; color: #004136;">Your Title Here</h1>
+            <p style="font-size: 20px; text-align: left;">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Illum nesciunt rerum dignissimos numquam corrupti, officia fuga voluptates ipsam molestias impedit ex
+                ipsum sequi expedita? Vero, magni dolore. Dolorum, perferendis optio! Lorem ipsum dolor sit amet,
+                consectetur adipisicing elit. Ducimus, nisi?</p>
+            <div class="small">
+                <h1
+                    style="text-align: center; font-size: 13px;color: aliceblue; font-family: Arial, Helvetica, sans-serif; padding-top: 8px;">
+                    SUBSCRIBE</h1>
+            </div>
+
+        </div>
+
+    </section>
+    <hr style="margin-left: 30px; width: 820px; margin-top: 20px; height: 2px;  background-color: #004136; ">
+    <div class="box5">
+        <h1 style="font-family: Arial, Helvetica, sans-serif; margin-left: 20px; color: gray; padding-top: 20px;">News
+            Letter</h1>
+        <hr style="margin-top: -20px; margin-left: 20px; width: 180px; height: 2px; background-color: #004136;">
+        <br>
+        <br>
+        <section class="main3">
+            <div class="box7">
+                <h1
+                    style="font-family: Arial, Helvetica, sans-serif;  color: #EDE8D0;  font-size: 20px; text-align: center; padding-top: 5px;">
+                    Your email address</h1>
+            </div>
+            <div class="box8">
+                <h1
+                    style="text-align: center; font-family: Arial, Helvetica, sans-serif; color: white; margin-top: 10px;">
+                    Sign up</h1>
+                <br>
+                <br>
+                <br>
+
+
+            </div>
+        </section>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1 style="font-family: Arial, Helvetica, sans-serif; margin-left: 20px; color: gray; margin-top: -3px;">Your
+            Title</h1>
+        <hr style="width: 150px; margin-left: 20px; height: 2px; background-color: #004136; margin-top: -20px; ">
+        <section class="main5">
+            <div class="circle_box1"></div>
+
+            <div class="circle_box2"></div>
+            <div class="circle_box3"></div>
+        </section>
+        <section class="main6">
+            <div class="circle_box4"></div>
+            <div class="circle_box5"></div>
+            <div class="circle_box6"></div>
+
+        </section>
+
+    </div>
+    <section class="main4">
+        <div class="box9">
+
+            <h1 style="font-family: Arial, Helvetica, sans-serif; color: #004136;">Your Title Here</h1>
+            <p style="font-size: 20px; text-align: left;">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Illum nesciunt rerum dignissimos numquam corrupti, officia fuga voluptates ipsam molestias impedit ex
+                ipsum sequi expedita? Vero, magni dolore. Dolorum, perferendis optio! Lorem ipsum dolor sit amet,
+                consectetur adipisicing elit. Ducimus, nisi?</p>
+            <div class="small">
+                <h1
+                    style="text-align: center; font-size: 13px;color: aliceblue; font-family: Arial, Helvetica, sans-serif; padding-top: 8px;">
+                    SUBSCRIBE</h1>
+            </div>
+            <hr style="height: 2px; background-color: #004136; margin-top: 60px; width: 820px;">
+        </div>
+        <div class="box10"></div>
+    </section>
+    <section class="main7">
+        <div class="box11">
+            <div class="image9"></div>
+            <div class="text1">
+                <h1
+                    style="font-family: Arial, Helvetica, sans-serif; font-size: 20px; padding-top: 10px; color: #004136;">
+                    Your title here </h1>
+                <p style="font-family: Arial, Helvetica, sans-serif;">Lorem ipsum dolor sit amet consectetur adipisicing
+                    elit. Quibusdam, nemo.lorem</p>
+                <div class="small">
+                    <h1
+                        style="text-align: center; font-size: 13px;color: aliceblue; font-family: Arial, Helvetica, sans-serif; padding-top: 8px;">
+                        SUBSCRIBE</h1>
+                </div>
+                <p
+                    style="text-align: right; margin-right: 80px; margin-top: -8px; font-family: Arial, Helvetica, sans-serif;">
+                    Share</p>
+                <p style="text-align: right; margin-right: 40px; margin-top: -35px;"><img src="ficon.png" alt="icon"
+                        height="15px" width="15px"></p>
+                <p style="text-align: right; margin-right: 15px; margin-top: -35px;"><img src="ticon.png" alt="icon"
+                        height="15px" width="15px"></p>
+            </div>
+        </div>
+        <div class="box12">
+            <div class="image10"></div>
+            <div class="text2">
+                <h1
+                    style="font-family: Arial, Helvetica, sans-serif; font-size: 20px; padding-top: 10px; color: #004136;">
+                    Your title here </h1>
+                <p style="font-family: Arial, Helvetica, sans-serif;">Lorem ipsum dolor sit amet consectetur adipisicing
+                    elit. Quibusdam, nemo.lorem</p>
+                <div class="small">
+                    <h1
+                        style="text-align: center; font-size: 13px;color: aliceblue; font-family: Arial, Helvetica, sans-serif; padding-top: 8px;">
+                        SUBSCRIBE</h1>
+                </div>
+                <p
+                    style="text-align: right; margin-right: 80px; margin-top: -8px; font-family: Arial, Helvetica, sans-serif;">
+                    Share</p>
+                <p style="text-align: right; margin-right: 40px; margin-top: -35px;"><img src="ficon.png" alt="icon"
+                        height="15px" width="15px"></p>
+                <p style="text-align: right; margin-right: 15px; margin-top: -35px;"><img src="ticon.png" alt="icon"
+                        height="15px" width="15px"></p>
+            </div>
+
+        </div>
+    </section>
+    <div class="box13">
+        <h1 style="font-family: Arial, Helvetica, sans-serif; color: white; padding: 30px;">Follow</h1>
+        <hr style="width: 110px; height: 2px; background-color: whitesmoke; margin-left: 30px; margin-top: -40px;">
+        <section class="icon">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/053/208/655/small/facebook-logo-black-and-white-color-free-png.png"
+                alt="icon" width="80px" height="80px">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/065/386/515/small/instagram-circle-white-logo-icon-ig-app-transparent-background-premium-social-media-design-for-digital-download-free-png.png"
+                alt="icon" width="80px" height="80px">
+
+                <img src="https://static.vecteezy.com/system/resources/previews/065/386/806/non_2x/whatsapp-circle-white-logo-icon-wa-app-transparent-background-premium-social-media-design-for-digital-download-free-png.png"
+                alt="icon" width="80px" height="80px">
+                 
+
+
+        </section>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
